@@ -1,0 +1,24 @@
+{
+  "name": "WEBTOON Test",
+  "sources": [
+    {
+      "id": "multi.webtoon",
+      "name": "WEBTOON",
+      "version": 6,
+      "iconURL": "icons/multi.webtoon-v6.png",
+      "downloadURL": "sources/multi.webtoon-v6.aix",
+      "languages": [
+        "en",
+        "zh-Hant",
+        "th",
+        "id",
+        "es",
+        "fr",
+        "de"
+      ],
+      "contentRating": 0,
+      "baseURL": "https://www.webtoons.com",
+      "minAppVersion": "0.7.2"
+    }
+  ]
+}
